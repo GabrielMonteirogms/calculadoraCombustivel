@@ -1,0 +1,128 @@
+/* Styles CSS do projeto */
+
+body {
+  font-family: sans-serif;
+  background-color: #252326;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.container {
+  background-color: #2c525a;
+  align-items: center;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  padding: 16px 32px;
+  border-radius: 32px;
+  box-shadow: 0px 16px 32px rgba(0, 0, 0, 0.7);
+  /* 0- deslocamento horizontal
+       8- deslocamento vertical
+       16- raio de desfoque, quanto >, mais borrada 
+       rgba - cor em rgbd da sombra */
+}
+
+h1,
+h2 {
+  color: #ffffff;
+}
+
+form {
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* distribui entre os elementos */
+  align-items: center;
+}
+
+label {
+  font-weight: bold; /*negrito*/
+  font-size: 1.1em; /* 10% a mais que a fonte padrão */
+}
+
+input {
+  border-radius: 16px;
+  padding: 12px;
+  width: 170px;
+}
+
+button {
+   text-align: center;
+  padding: 12px;
+  width: 170px;
+  border-radius: 16px;
+  cursor: pointer;
+  border: none;
+  color: #fff;.peso {
+  width: 170px;
+  display: flex;
+  flex-direction: row;
+}
+}
+.calcular {
+  background: #597558;
+}
+.limpar {
+  background: #e74c3c;
+}
+.logo {
+  width: 350px;
+}
+
+.peso {
+  width: 170px;
+  display: flex;
+  flex-direction: row;
+}
+
+.altura {
+   width: 170px;
+   display: flex;
+   flex-direction: row;
+ }
+
+#resultado{
+  margin-top: 16px;
+  text-align: center;
+  font-size: 1.1em;
+  padding: 24px;
+  border-radius: 8px;
+  
+}
+
+.resultado-erro{
+  background: #d1aa76;
+  color: orange;
+}
+
+.resultado-abaixo{
+  background: #abaaee;
+  color: blue
+}
+
+.resultado-normal{
+  background: #d4efdf;
+  color: green;
+}
+
+.resultado-sobrepeso{
+  background: rgb(219, 213, 177);
+  color: rgb(141, 141, 44);
+}
+
+.resultado-obeso1{
+  background: #d89292;
+  color: red
+}
+
+
+.resultado-obeso2{
+  background: #d89292;
+  color: red
+}
+
+
+.resultado-obeso3{
+  background: #d89292;
+  color: red
+}

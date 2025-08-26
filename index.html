@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cálculo IMC</title>
+    <!--css-->
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="images/imagem_imc.png"
+        class="logo"
+        alt="Cálculo IMC"
+        title="logo do Cálculo IMC"
+      />
+
+      <h1 title="IMC é o índice de massa corporal">Cálculo do IMC</h1>
+
+      <form id="formIMC">
+        <label>Peso (kg)</label>
+        <div class="peso">
+          <input type="number" id="peso" step="0.1" required />
+          <i class="fa-solid fa-dumbbell"></i>
+        </div>
+
+        <label>Altura (m)</label>
+        <div class="altura">
+          <input type="number" id="altura" step="0.01" required />
+          <i class="fa-solid fa-ruler-vertical"></i>
+        </div>
+
+        <button type="submit" class="calcular">Calcular</button>
+        <button type="reset" class="limpar">Limpar</button>
+
+        <h2>Resultado</h2>
+        <div class="resultado"></div>
+      </form>
+      <p id="resultado"></p>
+      <!--p= parágrafo -->
+    </div>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
